@@ -1,0 +1,24 @@
+# Core Dependencies
+faster-whisper>=1.0.0
+torch>=2.0.0
+
+# Audio Processing
+librosa>=0.10.0
+pydub>=0.25.1
+webrtcvad>=2.0.10
+soundfile>=0.12.1
+
+# Numerical Computing
+numpy>=1.24.0
+scipy>=1.11.0
+
+# API Server
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Optional: Speaker Diarization (commented out - can be heavy)
+# pyannote.audio==3.1.1

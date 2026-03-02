@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Data directories (ephemeral — primary storage is Cloudflare R2)
+data/uploads/*
+data/audio/*
+data/text/*
+data/syncs/*
+data/database.sqlite
+
+# Keep directory structure
+!data/uploads/.gitkeep
+!data/audio/.gitkeep
+!data/text/.gitkeep
+!data/syncs/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+venv/
+env/
+.python-version
+
+# Models (Whisper models can be large)
+models/
+*.pt
+*.pth

@@ -2,11 +2,14 @@
 # https://nixpacks.com/docs/configuration/file
 
 [phases.setup]
-# Install FFmpeg (required for audio conversion) and Python 3 (required for node-gyp / better-sqlite3 build)
-nixPkgs = ["ffmpeg", "python3"]
+# nodejs_20 provides both node and npm.
+# ffmpeg is required for audio conversion via fluent-ffmpeg.
+# python3 is required for node-gyp (better-sqlite3 native build).
+nixPkgs = ["nodejs_20", "ffmpeg", "python3"]
 
 [phases.install]
-# Use npm ci for reproducible, production-only installs
+# Use npm ci for a clean, reproducible, production-only install.
+# The bun.lock file is present but we use npm to guarantee npm/node availability.
 cmds = ["npm ci --only=production"]
 
 [start]
